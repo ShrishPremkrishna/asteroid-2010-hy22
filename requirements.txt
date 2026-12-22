@@ -1,0 +1,7 @@
+numpy==2.2.6
+scipy==1.18.1
+astropy==8.0.3
+requests==2.34.2
+matplotlib==3.10.9
+rebound==4.6.0
+assist==1.2.3
